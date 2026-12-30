@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>English Level Test</title>
+<meta name="claude:search" content="A short five-question English quiz with multiple-choice answers and a score at the end.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Amiri:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="quiz"><div><h1>English Level Test</h1><p>5 quick questions · choose the best answer</p><p id="q" aria-live="polite"></p><div id="opts"></div><p id="fb"></p></div></div>
+<canvas id="nile" aria-hidden="true"></canvas>
+<p id="hint">A felucca is bringing you something…</p>
+<button hidden id="env" aria-label="Open Nour’s letter">
+<span class="flap"></span><span class="seal" lang="ar">نور</span><span class="stamp"></span><span class="to">To Nour, open me</span>
+</button>
+<article id="letter" hidden>
+<p>Dear Nour,</p>
+<p>Happy New Year. We don’t get to see each other much, but that never changes how much your friendship means to me.</p>
+<p>I hope 2027 brings you peace, good news and reasons to laugh. And I hope it brings us more time together.</p>
+<p>Love you, my friend ❤️</p>
+</article>
+<script src="script.js"></script>
+</body>
+</html>
